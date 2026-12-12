@@ -1,0 +1,33 @@
+.categories { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.category { position: relative; aspect-ratio: 3 / 4; border-radius: 14px; overflow: hidden; }
+.category img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+.category:hover img { transform: scale(1.07); }
+.category span { position: absolute; inset: auto 0 0; display: flex; justify-content: space-between; align-items: center; padding: .8rem 1rem; background: var(--lime); color: #0a0b09; font: italic 800 1.6rem var(--display); text-transform: uppercase; }
+.toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin-bottom: 2rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 2rem 1rem; }
+.card { display: flex; flex-direction: column; width: 100%; text-align: left; }
+.card-media { position: relative; display: block; aspect-ratio: 4 / 5; border-radius: 14px; overflow: hidden; background: var(--surface); margin-bottom: .8rem; }
+.card-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+.card:hover img { transform: scale(1.06); }
+.badge { position: absolute; top: .75rem; left: .75rem; background: var(--lime); color: #0a0b09; border-radius: 6px; padding: .15rem .55rem; font-size: .7rem; font-weight: 700; text-transform: uppercase; }
+.card-cta { position: absolute; inset: auto .75rem .75rem; background: #0a0b09e6; border-radius: 999px; padding: .65rem; text-align: center; font-size: .8rem; font-weight: 700; text-transform: uppercase; opacity: 0; transform: translateY(8px); transition: .25s; }
+.card:hover .card-cta, .card:focus-visible .card-cta { opacity: 1; transform: none; }
+.modal { margin: auto; width: min(880px, calc(100% - 2rem)); max-height: calc(100dvh - 2rem); border-radius: 20px; }
+.modal-body { display: grid; grid-template-columns: 1fr 1fr; }
+.modal-body > img { width: 100%; height: 100%; object-fit: cover; min-height: 420px; }
+.modal-info { display: flex; flex-direction: column; gap: .75rem; padding: 2.5rem 2rem 2rem; }
+.modal-info h2 { margin: 0; font-size: 2.8rem; }
+.modal .close { position: absolute; top: .75rem; right: .75rem; background: #0a0b09cc; }
+.modal-actions { display: flex; gap: .75rem; margin-top: auto; padding-top: 1rem; }
+
+@media (max-width: 1000px) {
+  .categories { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .grid { grid-template-columns: repeat(2, 1fr); gap: 1.5rem .75rem; }
+  .card-cta { display: none; }
+  .modal-body { grid-template-columns: 1fr; }
+  .modal-body > img { min-height: 0; height: 260px; }
+  .modal-info { padding: 1.5rem; }
+}

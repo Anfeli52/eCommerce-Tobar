@@ -1,0 +1,21 @@
+.hero { position: relative; min-height: min(80vh, 760px); display: flex; align-items: center; padding: 4rem var(--pad) 8rem; isolation: isolate; overflow: hidden; }
+.hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; filter: saturate(.85); }
+.hero::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #0a0b09f2 20%, #0a0b0999 55%, #0a0b0933), linear-gradient(0deg, var(--bg), transparent 45%); }
+.hero h1 { font-size: clamp(4rem, 12vw, 9.5rem); margin: .75rem 0 1.25rem; }
+.hero h1 em { color: var(--lime); }
+.lead { max-width: 26rem; color: #d6dacd; font-size: 1.1rem; margin-bottom: 2rem; }
+.perks { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: -4.5rem; padding: 0 var(--pad); }
+.perks li { background: #141612e6; border: 1px solid var(--line); border-radius: 14px; padding: 1.25rem; }
+.perks svg { color: var(--lime); }
+.perks h3 { font-family: var(--display); font-size: 1.7rem; text-transform: uppercase; margin-top: .5rem; }
+.perks p { color: var(--muted); font-size: .85rem; }
+.banner { position: relative; margin: 5.5rem var(--pad) 0; border-radius: 20px; overflow: hidden; isolation: isolate; }
+.banner img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.banner::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #0a0b09f0 30%, #0a0b0955); }
+.banner > div { padding: clamp(2rem, 6vw, 5rem); }
+.banner h2 { font-size: clamp(3rem, 8vw, 6rem); margin: .5rem 0; }
+.banner .btn { margin-top: 1.5rem; }
+
+@media (max-width: 1000px) {
+  .perks { grid-template-columns: repeat(2, 1fr); }
+}

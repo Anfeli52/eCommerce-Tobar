@@ -1,0 +1,32 @@
+.announce { background: var(--lime); color: #0a0b09; text-align: center; font-size: .78rem; font-weight: 500; letter-spacing: .04em; padding: .45rem 1rem; }
+.header { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 1.25rem; height: 72px; padding: 0 var(--pad); background: #0a0b09e6; backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.logo { font-size: 1.9rem; }
+.logo span { color: var(--lime); margin-left: .25em; font-weight: 600; }
+.nav { display: flex; gap: 1.6rem; margin: 0 auto; font-size: .82rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; }
+.nav a { color: var(--muted); transition: color .2s; }
+.nav a:hover { color: var(--lime); }
+.search { display: flex; align-items: center; gap: .5rem; background: var(--surface-2); border-radius: 999px; padding: .5rem 1rem; color: var(--muted); }
+.search:focus-within { box-shadow: 0 0 0 1px var(--lime); }
+.search input { background: none; border: 0; outline: 0; color: var(--text); width: 11rem; }
+.cart-btn { position: relative; }
+.count { position: absolute; top: 2px; right: 0; min-width: 19px; height: 19px; padding: 0 4px; border-radius: 99px; background: var(--lime); color: #0a0b09; font-size: .7rem; font-weight: 700; display: grid; place-items: center; animation: pop .35s; }
+.menu-btn { display: none; }
+@keyframes pop { 50% { transform: scale(1.45); } }
+.footer { display: flex; flex-direction: column; align-items: center; gap: 1.25rem; margin-top: 5.5rem; padding: 3rem var(--pad) 6rem; border-top: 1px solid var(--line); text-align: center; font-size: .9rem; }
+.float { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 9; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: #25d366; color: #fff; box-shadow: 0 8px 24px #0008; transition: transform .2s; }
+.float:hover { transform: scale(1.08); }
+
+@media (max-width: 1000px) {
+  .menu-btn { display: grid; }
+  .header { gap: .5rem; padding: 0 1rem; }
+  .nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; padding: 1.25rem 1.5rem; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .nav.open { display: flex; }
+  .search { margin-left: auto; }
+}
+
+@media (max-width: 640px) {
+  .logo { font-size: 1.5rem; }
+  .logo span { display: none; }
+  .search { flex: 1; min-width: 0; }
+  .search input { width: 100%; }
+}

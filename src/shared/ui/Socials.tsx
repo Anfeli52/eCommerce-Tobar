@@ -4,8 +4,6 @@ import { Icon, type IconName } from './Icon'
 const LINKS: { icon: IconName; label: string; href: string }[] = [
   { icon: 'instagram', label: 'Instagram', href: STORE.instagram },
   { icon: 'whatsapp', label: 'WhatsApp', href: whatsappUrl('¡Hola! Quiero más información.') },
-  { icon: 'facebook', label: 'Facebook', href: STORE.facebook },
-  { icon: 'tiktok', label: 'TikTok', href: STORE.tiktok },
 ]
 
 export function Socials() {
